@@ -1,9 +1,9 @@
 cask "constly" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "4.23.1"
-  sha256 arm:   "3117c3935f5c322d09ec0e59fb2292dbc20d620d3676e71f91d6c4323cdd4db8",
-         intel: "2172b42ccbe5225dd4d478750ead4ebaad588917d5c23d3db02cf501044d0f71"
+  version "4.23.3"
+  sha256 arm:   "e28908c35edede7a6a018ef90eeda3baa7e2c6d09bd7ebf251e478d45e46275b",
+         intel: "4a8ea45a42f23d6e44a173a4003867303d586b46429a2c64c56184e6b9c7487a"
 
   url "https://github.com/RunTheWall/constly-app/releases/download/v#{version}/Constly_#{version}_#{arch}.dmg"
   name "Constly"
